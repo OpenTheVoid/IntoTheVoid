@@ -1,0 +1,36 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: Org.BouncyCastle.Crypto.Paddings.X923Padding
+// Assembly: Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: CB63CE68-BE6B-4FA2-B734-3D1FD32F0277
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp-firstpass.dll
+
+using Org.BouncyCastle.Security;
+
+#nullable disable
+namespace Org.BouncyCastle.Crypto.Paddings;
+
+public class X923Padding : IBlockCipherPadding
+{
+  private SecureRandom random;
+
+  public void Init(SecureRandom random) => this.random = random;
+
+  public string PaddingName => "X9.23";
+
+  public int AddPadding(byte[] input, int inOff)
+  {
+    byte num = (byte) (input.Length - inOff);
+    for (; inOff < input.Length - 1; ++inOff)
+      input[inOff] = this.random != null ? (byte) this.random.NextInt() : (byte) 0;
+    input[inOff] = num;
+    return (int) num;
+  }
+
+  public int PadCount(byte[] input)
+  {
+    int num = (int) input[input.Length - 1] & (int) byte.MaxValue;
+    if (num <= input.Length)
+      return num;
+    throw new InvalidCipherTextException("pad block corrupted");
+  }
+}

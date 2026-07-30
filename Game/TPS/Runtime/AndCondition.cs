@@ -1,0 +1,26 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: TPS.RunTime.AndCondition
+// Assembly: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: BF1AB7EC-C9BA-4F5B-859B-95D1F3A4B3BA
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp.dll
+
+using TPS.RunTime.Skill;
+
+#nullable disable
+namespace TPS.RunTime;
+
+public class AndCondition : ISkillControlCondition
+{
+  public ISkillControlCondition[] condiAray;
+
+  public bool CanTrigger(SkillUnitBase skillUnit)
+  {
+    ISkillControlCondition[] condiAray = this.condiAray;
+    if ((condiAray != null ? (condiAray.Length != 0 ? 1 : 0) : 0) == 0)
+      return false;
+    bool flag = true;
+    foreach (ISkillControlCondition controlCondition in this.condiAray)
+      flag = flag && controlCondition.CanTrigger(skillUnit);
+    return flag;
+  }
+}

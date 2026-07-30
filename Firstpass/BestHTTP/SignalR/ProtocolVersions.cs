@@ -1,0 +1,15 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: BestHTTP.SignalR.ProtocolVersions
+// Assembly: Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: CB63CE68-BE6B-4FA2-B734-3D1FD32F0277
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp-firstpass.dll
+
+#nullable disable
+namespace BestHTTP.SignalR;
+
+public enum ProtocolVersions : byte
+{
+  Protocol_2_0,
+  Protocol_2_1,
+  Protocol_2_2,
+}

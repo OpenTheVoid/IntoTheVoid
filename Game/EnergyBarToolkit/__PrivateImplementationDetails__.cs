@@ -1,0 +1,355 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: <PrivateImplementationDetails>
+// Assembly: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: BF1AB7EC-C9BA-4F5B-859B-95D1F3A4B3BA
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\hotdll\Assembly-CSharp.dll
+// Compiler-generated code is shown
+
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+[CompilerGenerated]
+internal sealed class \u003CPrivateImplementationDetails\u003E
+{
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u003006358ECAA20FE349A6330FA7369B52868EF505891E97B0973EA007AD051D2BA;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u00300877BF35E6B17E21B787D3420D5C9EF798F56FF0B595599CB61051DC3CDA49A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u003010B4A326668E02C78C7156997433CDDCC03FC193F0560090E0DD4852B1F15EE;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u00302A1820313742023C3CE7793B484D87C24EC49864900F5AD93FD9967C65EB17F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D60 \u003054665C91350170370ED0354EC37132A8E9C3DAC6E65469FA590D0C63D5C7FC8;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D32 \u003068C3D62E075FC80DA9EFB753B4F46200894EF1E2D29BA1EC4995D7832D3F2DF;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D36 \u003073B683C435C40F356C038E586AFF3272A38FF36A4A0FB40ABADD777CDBC4C3B;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u003096B90F26FB3FD10D6DDEBEA41C5B21860D4CFA9C3670D215DD37D76CDA0BB0A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u0030A389783AF9AC112B6DE32EB03659EAB9F1CA425FE8EF2B08F60454BC1F7395B;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u0030A5EF2CA36DF23AE7DF55433D781186D41A4F6F372B624675151CDCB4A5C1382;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0030B64A0D0C4AEBF382AA2E5DA6C47690DCF46C360C34D88FE6A5C95C76A32717E;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u0030CFB5DE6251F8AF5680DBFA843420A81941FAE34DD4578BD437B97FA5247DBD3;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0030E64535F5716024FB1680D7C15F393CF55117323581CD1D565DFCE43BF718280;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0030EE8A731FD132DAD92DD7C12A97FBA88E658B51B71A680F5EED252CFD25C46F6;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 \u00311CD03B93BDC0ED206D2FF1051232EA14E830A313FB6B2EFC8C5F5828409F412;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D1024 \u00312F3E0576D447EB37B36D82BA0C1C5481B8F0D12FDC70347CE4A076B229D4C86;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u00317481BD14BCDE11AA319B4169868977CF3C7942B5A132346191FEC1F687D4463;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0031912BE9413AD990451F76D2F0F6CC2183CFDB5753193D23515D4C6BB7FB01F14;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u0031B897DDDD4C151E2A2E6E3E91B7EA0F7FC4FD5ED00EF1C9669E8566393A02586;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0031D337C4F9E077391AFABA053F44424B966187BE800D9D4F84099E6DFCB350C5D;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u0031DD041525D5054321A7C2707CC889AB07DFF2F68C53FD340EB3EEEDFDF5556FF;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D28 \u0031F81D7B7F1AC3E91CE24AAE8F8828EF69DCD0F6644445ABB7C42153FAC1F2FEC;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u003211023ADA03A4A4249052736840C255E4880792F4D287A1A535799EA0A9A2D56;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u00321A076A4619AC9D23CB2B781224A056B204A7CEDB30955F51B307343DD91F2DB;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u0032239887C2F473966458F5824BB9D24E33878979B26DE92E5B531958335A2EC05;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u003229FBE655CB76B8C8509CD17D53CEB7268A59296A1012D607306ADCF7C569BD9;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u003238AA28DEE1E88F54EF49233AE3A9D84F8ACEE75E217E8B1DE0E3A9C016CE770;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D32 \u00323ED6B7B59AA900E53D14A3735CE17DAE80121CD0DAB8AB406F17F9C4759A705;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D144 \u00324FA513C756CB2D559F79088D3F443D0F39B8A0EAF53C8A28EA7BF82704F7124;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0032523157106743BE4015D5CFF1509531C5F0084E9AC789B678C7143863E0B567A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D28 \u003267F74F56D9D8F1E1157DBCE7CDAD2D4D444C6F3B0AC92665608284F86266093;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u0032A0CA8E91DF273C8EA394049E67496C1A374A2394BB4BAB484BDA75B4C9AE6AA;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0032A19E4C989B3E4C8CE2381F8F42AD62962ED21958353433D8E8EDF5195BE7825;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u0032B1B3D7F4749FC0B6FB8153C0D076320AFF36E0C9ECDC5B9AD406A37A99ADD6C;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D32 \u0032B88FDA25CF69B19458308581CB834612FE049F76387549EEEFE0F09657E840D;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 \u0032BA84A7C454158A68A9068884E58464E0B054F73ECFE37A4A35978589F021D1D;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0032BBE830C8B59978DDEA518815F528BBE1D110CCB71CF1F85CBD34039B7BE260B;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u0032C483FDADEDDF78D9AD7C5B9132AA711F94B3EA090CAF6875C6FC47CBD37A37F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0032DCE2915D58117430202D321A265995C2EF8B765D0AA49B52B82339A025A88EB;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D32 \u0032EF83B43314F8CD03190EEE30ECCF048DA37791237F27C62A579F23EACE9FD70;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u0032F411D6B6220E87818E8EAE6341AB1A85713ACBB80C79145BDE016A8CC11C085;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u00331237037D45D24B93BF79B379B338501F5125C6FDF0D21F7EA6D7520E30442EC;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u003315F3F3647E71202E6A24C6A8741C8CE8D76632BF84D40981D020D3FB91438F8;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u003323ACB2F30601E4FA049C44578F09D74DF84A1700D8D44537FFF846914AB7FFF;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u003325BEEE7EA05B1B0F87354B805D43018A15567BDFCA3EE91DF9D0FC3028555DC;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D96 \u00332AB46E08D28D575FD2B26144976C2C36E35051F2AA18EAC9C528A8900F30830;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u00333470F43CD02663E0A7BE3F6305FF33C9614C99D42127546F4A64A2CB174CFCD;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u00333D46A80B57510E76F5055C377CC9416A19CD41CEDAA012125EE9E84D7652BF9;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u00334B4B351E440DFD5281F2C59FF7327FDDEEEAA85472A88F4DCB0241C5A29DC87;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u00334FA9F79F3F34E0B2A90CDF7DF9E65C6D06CD28FA9522C6B9EAD6A565C156605;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u00335A5D33B2AA61BBFD4D736D11DB2141A1FED5E73DF313C9FAECACCA5DC561DBB;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D36 \u0033668E9576FC183AAF48D1289C2F75552F3AA6BA9D69447A9D01F193BC21E2337;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u00336ADC60DF5DB4194D92ADA1F2C6B342427DFFDC64A250027F711641BC1D5D60B;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u0033721B8DDDAA92404A7DE4CF198CD76A9A31443830F4AA448AC259B8DDDF2F344;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0033AFF686504DC47496A121D4B7BFC8BFEB8DA73C4DBD90D19E890A6252CA8BB2F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0033B04EE071CAC282D4CB540D40412FB875811B5A5A9CCF8DF84265A32EC80C6CF;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u0033C80D6B29493139AD7EE1F6A5B217F3AC981C1A77E595DE33407A270D8757170;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0033E221FC2F49EFFF38E683B7E9D5945853D5C51A7FD4CFC56C1D1A4CE0F1EC9ED;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D96 \u00342763D18097E3E2735568A45900B2C727EE3A5E95D603EBC59F269081D3F665B;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D36 \u0034521CB0A80D86F2E8AC106E63DC4D3734B62EFEC3F6380A6C14196D4034EDF84;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D68 \u0034935D994BB869DC5A08C4E1647D130624D966E35D3F489F82277213D9CD54139;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D144 \u0034A0566040803CD06AD41CD8C47FC4AC98D6F98B5401D80C08C317FB01F2E3061;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u0034AFBFF3866B19646E12AD38E73DC41E53C2D83FE485813FF9F47CCC58DAD8414;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0034D309E4BB07C08E17DC21C6E45BCC5A508307933D3842D385D08A22902946D72;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u0034D5B3DA161CADA773F004650D2F4FD90DB3A77A023E6100E2E2F2A1556CCFD99;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0034DFA63F2E340BA9D036BEC9AA3DE190F56A8759862AE72ED49423973BB18C985;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u0034E8F3AB68B2E28D0839B1F273CBF31A21562F128D36B7E7F3AA99E21085B3776;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0034F6ADDC9659D6FB90FE94B6688A79F2A1FA8D36EC43F8F3E1D9B6528C448A384;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u00351569455FAF07D20EB67DA84E8AC2B3DD14B75D359808CD919099824EFC3CC01;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u00353E00FE48D905487AABB1BB8E371533ED0F11024E4188C0AEAC699FFE5AD99A4;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u003551A9F570EB25C42FEB80D440363C42C541A11D260B93B4CF40DE0CFB3B0DAAF;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u003555705C6D3383A0A0879CFC94C91E0926C04A29190091A0ABB97D6E788432306;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u00355615EF5564622564B3A0221C975D960BC0AE4C6A115F12D19D4BD311D5D9457;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u003563F4CB18B84037BB79A5E023971D8068FEC3177A6E2A5BE3836E9AB71978748;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D40 \u00356794BE67B05A98671C09D9B291B764A684F023C41794152C080D76DAF4DE9CE;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u00358C933B86505C96356DB88A8366401817C66192CC1DED7F1BB58066E1F520581;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u0035C5B12CCF69A1B1FA4A389F0DB6F0A6BBAB404FC35E69FF27DE7AB760B0565DC;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u0035C84A391C9FB1207D29FAE5C571FC0F3EED2D0C1612BA873AA9AE78EE99D79F0;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D28 \u0035E95818423BD6C69865A95FD9125F964F8F2D945C6ACF4E2598D2571970ECBC3;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u003600B5EAF87E76D159E7126318EF855D33B07A643EDD080D81626055029EF2361;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u00360FC888E06D00B96A1A0759D19E1560B60BB16AA58EF82393B4FB284CF3E87BE;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u00361ACED116A0FA33F17DC964C3A0E026B4F1E87662FF949196D54752F53B57A6D;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 \u00361F940326A5F09660A64D55BC246C1636F4B203C3B137719803455F375213E8A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u003620534855CDB23EAB2ED3D22EC0BE7FCF8D27E9B7FA7026D39267436F680CDAB;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u003650242FA30E60BEC8DB3C8E7D289F4C002888E5FAA6049B91F0ECB778106141F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D48 \u0036504D4CE9A71074AF5899D1824D99C25D619838E375880B6F149EC808058CFC1;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u003651755977F60BAB5F1C828A7DA7F7D560283EA4DEDBAAC6B60DEA1031618918C;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u0036745615B5910B945FAC05CAD545524CBBDA7D8B948FF247B14980FEBC83EF50C;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0036796B1DF7D875DC5E694474FF09CC984BE6C1AD8E1242CC60CAD4DB27788F608;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u00369E1413480B621E8DA09E1DA4C8C94C1699ADB4221BFEB2E9CB8C497C759170A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0036A82EC2E17316AA66DBD450123CA750D8B45A4D113D53394F873FF3D4B8A765F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0036AB04621231357AF627B553ED09DEAF704BB2A616AF0CD355EFEA9A2B2F82616;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u0036BD46672579E860934ED8A1874050F22CD2B3E76E4AFB11AF688A31AC5470324;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D40 \u0036DB023C3A77A27878838EB811CE4881CB998627897938E557BA7BDD438C4B2B4;
+    internal static readonly long \u003708C587947821419FDFD5AAF3ADB5B7EF7DD0FCC01A00DD23691DB9D434C591E;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u00370FB10FDE716199CADAECCD67D8D7065A0925E28ECD9826CD746BAA5ABDBDBBB;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u0037232ED460D4F79E53717A153E561CEE905F9F0BF96A98E69CCDAFBAB21C3B432;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u00373868A7271187C917C8959B81A024A00C1580F651A335DD12C4D2C06F74FA1CA;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u00373E6E64B64CCADF091BE8790DD4A758DB959C64B0FB0C09024A160357331B89E;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D40 \u00374814A2DFE48B16C1F827C9B234B92D66BB202E61D0733D5F91FB55E8480B905;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0037794BC0631752C5935B3E1B33EA52ADD5783C46B5AD6D8A4346E448FE3D0CC98;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u00378C74B21A02B0823960A428F38D489BE7808948BFA41134D2CAE228645DF1B41;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u00379087910C15DDF67D9BB15F3CB2FD33E5B400585FB4ECC8453223818FDDEF956;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u003790E87EAA4A9FBFB3425E2666DFAEC98428628AF8C1E3A7F353D95ED0341C4FF;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u00379F2A4DA15E31B933EF794B6F0A825D72D2BC94C887C03183BAA43A1D09FDBFF;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D28 \u0037A4B255586815A691F12CDC1F89E86D19BA5F885FA75FE072FD8A3748B4BB2E6;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 \u0037B42CACFBCCBF41CAC4A7450598DE88885FAB44213FA13AF46FDEC70B8555BF4;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u0037D802D0164BCD87EC3A8E3DFCEFFEF97FFF080E8C9ACB464CBC880F0809ACDEE;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0037F2CA91DF9223787940A3DEFA5DE1CED6EFF586DF934F6642C02DC68DC36C6BA;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D36 \u0037F57D1F35B0983620195649AE48F6FD232CC4CC87F3B28B33C695D87FD5DDD9D;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 \u0037FE0750C44E8F37AC409E63EBE8A1349F77208FC49253510C1EA183ECCF3B5EA;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u00380178C867447151986BF281A389CBBF50BAB6130C7F80BC91A9B5414E88CC026;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u00381A2947670BC8FB1C221CEA8C68DAAF6553F78C28F93A48E1EF9D30A9BC64873;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D80 \u003822D06342BCAEBFE6CFFCBF978AC916B9B7E7FC9E7B788B5E9D74AF71C2E5EEF;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u003873C1F020A1FA703AC3A845946960865F676E3BD300E0206A53995DE663EF1C1;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u00388AC8FE459FEFEA1CCA406A431351AC7AFA40E5A3FC5616B186FF9EDB55AA91F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D3 \u00388E8D60ABDF783D2436B3039DD0A281FA0B17EBBC2AB1461BE03D57C8A0BEC82;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D36 \u00389107E11FEA4FD4B3EABEB680C46C22EE6535EF6976E4988688DC9C78BC2B5A1;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u003893143A59EBFB0B7025BA3DB380030FF461D9EF565E9A44899D104E598789C18;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u00389970A9CE729C83B642F506FF63C278D563F4B086221D7E14CBBA5EC47E42724;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u0038B7F2E59C3396DD18339699667EBC4C229843A54F8A78A67778453124ADCE6AB;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u0038F09C6C9C4C68B3654BDE05B6675D6A7B130C085095068EAA090B2AB183EE72A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u00390D5E238856B3C20DF78C490EC49D5C297FF54A9958790D9E59F90856AD0F1D9;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 \u00391AF64A3E6BE44D3CD23520B57C3001FC51C30757EC25B6F7F51DFA584F7327E;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 \u003928366FFB8288FB9D59C95A9A3A1FDF6DB0AEBAA1A9E05DFF722DB0E22892912;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D96 \u003936B02279A7A2371E13F9BA7EE7E1C9442530C851A27DE50D9FDF76355866278;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D15 \u00395524C911AFEB934ED10A8D7FA3546CD5EBA4BFD0D0E8A1ABB244985A66F2D3F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 \u00396DB11F14AA1665D2677AE0A667A4DC1A9CD593A1BF228DCDA6B2FDB9D47DDE3;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 \u0039923AB64937C29D92991094C6F0197CCE8A1C631DB636D2C6646531C62160CA4;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 \u0039985C28125DBCDD78DCF08DDE8B09ABD26BB01ED765D22B7E7CA18442A0987BD;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0039B649A560A9ED5F7D21FAE26F87E0EDB01584A6732EF5F0DCC04702A293D8898;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0039D95DF828F99AE70AB5202DCFE8CBE85BE238C316BA40B00B95D0DD48903EB3E;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 \u0039DFD1B6AD9CFE5F2BFEA1C769FBC4D2BB5801D2345CE5358B4173FC8D46CF8EB;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 A01BD6C8FAEA3B2DD1607C106437B11AE7F6EEDC677F19DB091DDB6883801435;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 A06712AC3FEC553C86C1552F53F6D3A5B0EDA256390924BF38F68B9D2B36CA17;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 A10494D90314704E24CA5786F6376A6097558F10BB7880B539C8B80312DCA080;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 A2FCFF9484860CA8A67748FA96DB4006A864F2DA77B41121EBFFBDDABEACF3E5;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 A3BBF41275A6FBBB7D49B35F4E64CDE4A4C6D4664594B1C8C488B674AD9990DB;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 A55571C9DB30026E44AC0BDD7674D9C597D8254732FEB18418F3AAF8A5B4F418;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 A60117EA39594C6EBDEA787A0365747CA1D6BFB6917327E6437B2B8373008E31;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 A85756149A52946032DFE2C89A16AF327B77EE068757010E090B4403482938BC;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 A9D4B684200111D356A56A8116EEE0F4BB30F46D98FAB2D9DA09F476C3A8C70B;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 AAC06E10F04D9B674C2D57F8AAF8D11B7D50443DFB5C9D4E079BC52524777B95;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 ABA55C3BE2CC33C057809D999A27385B93C65607902D17E63750CB5C3C80F6F6;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 AC308D86F46B74A6F463B7CCBCE10CBA536FEDED10D7B6818008A7E9F2331A10;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 AD2CF1B0DA50A334C918B85510EEE249F03E40B9A45FF785B77948FD4ED0139B;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 AD69BEBF1D481C85EF1709DE1DAB2C8879798CD4CE149E1E7CDE283AF453BA48;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D36 ADB3235F4D123F10D3F96714D33B68107ED12373CC8BC22E4A2146829901F56F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 AF4D158C9C19339224E3E142B939843CA8094E153C0FDC1895286AC52623DC49;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D48 B0ADF0A77F02D2F5E42F76880FF89CF69EEF3ACE9E5994D7EDCE60B7D30FCEE4;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 B403245E39E7B51349E76670E76C0215A6E32D310FCAA5DC19682C015C394ED5;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 B415D61D04A0278C9B8FF8D0AEABA38900C6EC9AA5883573E31EAB4E16B42B7F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 B44D62231A35BB29B52C919277659881466389C5028091A0D9ABE4E9F27ED5B3;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 B5D565C4D932EDF37E8039156FB4F9391D01A5EA20FCD322DB107B5FB01AF5F3;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 B8284E90AD19A423F979F8360F9C45DCFD1F3D42AFFC242673F117DD5BD2A127;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D28 B86EFB1F329B3D44D21F4E27BE177DAFC0A5FEE06E3387055DBC1012B37A1F0C;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 B968C3BD5667E6949F0E132DE7833FDDBE6754FFB50AB71B832FCC0F402DD94A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 B99CC8B05C8C0564988388BEA01D77181F9BE258E7B9463412C1C7599E24888D;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 BA89DADCB6A674EBCDDCE4F6FE5FAA4FB737B57B2D2227DC409E839CCAE4702B;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D32 BAC4827C0B12437A2B0334B41E2BB44A2CA1B8DFFDC838D8C5C58284D445B383;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 BD026E4BAE7E188B05FE6C5A02B2043C4E4CC9C5F32CDD647FA6AC9A5A60FCC9;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 BEBDBC6F6BEDE9F24604F868270C91ADB0A3349D5BA6D0A4FEE6650FD32C0147;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 C2422A2158E69A6A7B3C68419CA0EEE605C77AED45F1138BD8B3182449197136;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 C371B3DB8ED59126AA84E5ABBB616AEC5DED744BF8310DC30FC512D5CCBFA8CE;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D32 C3C0D9B35D7E475A17E1D4768604E7314FA111DED04C66B79DE1918FFF3561D9;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 C488C4280C31C2482DCA5A20FB0C4BCD415C7F814AE3A786383656D749933A22;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 C63E00ACEE890DB2AD691E701BB4DD075F6D0D297AF1476A8D60ECA9DCAC6C2B;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 C6A70B740FB910CD3C20D9BCFF10F2988474203A9A1BE46FD44697A1E34E0FF1;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 C7BC4E96D29177587422F3F862A296F9E8EE6760AF65F8377435DB03E5E7A17B;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 C867A97890F06EABEB36478128AE6E14115D44AD9102DA12F7F83A063244895A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 C96AE0BD05DB496ACA296D6E6000B1419C0E4C92C0F38ACEAD9C0A1E82ADC48E;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 C9A76D45D0AADA24C1A37433B8F7AD76FEEDCE0250F8047FF0D38B63AF952E15;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D120 CB7517961C8AC07223569647C7AA96F9A7A1F60FF31F316A58285AEE3A007214;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D56 CBA9EFF82D7ADBA1FEAA0ACE4A0D481C3FBEE19CC322C22E07EAFA215DEE4CE8;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 CDAA281F522A254961801AE5DE455EAFF8E5CD870EA465B4B6D7BF7F610F61BB;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 CE88975A81FB3CA902D1F026222D2D81AD23849EA060FB011AA9C203C1504A4F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 CF60AF4EB5503F5B28273A030D3B3521A18AF3ABEC94AE07A96968467FE66643;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 CF97ADEEDB59E05BFD73A2B4C2A8885708C4F4F70C84C64B27120E72AB733B72;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 D147D00D8260549316F98E17D699C905E631AB5618E2CD0EF840CC2991865F16;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 D28E98EB902B539B81AB44F47AB2812B2B6FB401415628BF649BA221B5216A28;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 D3595C84A378FA5B099BC64664E345F186F8E0D72B3DA70BDE38CC7F4914D534;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 D43A758E538830BA9F03775BD3726D35BDFE61C061E218663A4891AD3594DFF0;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 D65DC7B23459D79240657779ED794A6377E3330842D9442A9F698D138DC0B3F2;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 D6C4A74E4F179BAC7D0E1B5838493F111F89DB5D8EEE1F6850E7172AFD9357FE;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 D7401136060D8D243351C37BDC636C07563F6C927BE0EAAB4E78F16EC766CF8E;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 D7FEFA5D9568616157440EB971007955FF7B53E708B095FD2E92F657FD7AEE6D;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D28 D85347A0848FEFAF95C48C5AFE909FB75F14B909C95A7827AAFCC68C03CE199A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D108 E0C9F262084117D70221422E6F01085F97AC97496172BE64A2DDFD386E920C78;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 E32B0F6DBDB299B3C1AC2D8AE4ED7F6D64016511C730AFD52E925A2DA1275B93;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D148 E3A847CD054A13D84E310C91E4E9EBD8DBDAEAFEC63FDED70AAC5A858C070529;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 E3D61D0B5FD0F2B58F93F9DEC24F72AC6CAB27B1F87B1265DED8E1855284BBEA;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 E473CC9D0CF2462DFAA43A4E2D615FC5E4C02F49EB507289C6C64AB60A042E92;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 E4AE042105F2C1193DD7E90021221E00D9560C23382434EC1102CC7FA8C52B8D;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 E6D648E24CF7107CA6F718EBDBA039BCA52F27CCD781E8CE04D17EF7B87179AD;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 E753E0FA2954B452FA7ED1C0E89C8FAE78A51ED9795730EB3480831CFDD17AF4;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D44 E75E6B972902BBE27B436ADCBE81EFAB7CA593BFA2B48068D2BCCB6B886B2D1A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 E7C4561C1C427CA019975CC218D36F19AB87AF2FB4904692A4671D6DBA3C2F12;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 E7C8F24CFF70C81EF4F56A62EA57E342162E0727ED52F850DEB430673B7449A5;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D40 E9B35C4C5FB6538193203435E7A945A76A41F95AE47EBDF0F921B82EA146FD2F;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 E9F8E879D6C9A5D7007DCFD4A06D3A82D46A3313A26F15E24FFB6DB67B19157A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 EAB3ECEB67B08EB1BB44F1EBF1D1ED69E5810708C220B1D1660C4A569072876A;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 EB365BB9FBB228B510AB4D46CB385015D0A62671FF532189D4F8BC6F24C5DAE7;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 ECA7F5110E4677B547D1F23D0F284A999D5B7EBF8658B233A929B626375274E9;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 F02B1265DA6D9ED0256634E0A719BE7574B5ABD1EDEE88EDBEAA3F26419E0B30;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 F0E53840386061DEDB54092495F9F7E6E62E5D7EBAA1B4895A26BC36A0CE2009;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 F26F54A7911B5F97F986AF698B4A4F5B555226FF967EC74E366F506DAD9A8877;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 F5C47AE5385005CFAB15913FFC04AB19A0D59CCFF6DDD96BCFCB74D711E7E3A0;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D24 F60369B49B978E6448A2E4C0E0E755D255CF905B0712AC0F33AC61E2C8244C50;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 F67C5FF154EE4961A5F9223699A9F82F6E06CB3C064EFBF28119E8A43639ED97;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D16 F7EF2F1FD22CD835732DAF713B22A8E899E8B15F5E5AC7162F3CDFD2F4A4A9AF;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 F8F762C9C9BBA8A791C7B6CDB1155592C050788B27A0B3A6550331A152052FE9;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 FB395B90C8BE735B58A313075DA832F0EB10BF034B15DEAE38E64FB7D8BB521D;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 FB68E9877BB160599072A8B3DCDED2C6457BCEDC8A0EE310D924F7CD97954182;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 FC74D4AC9D261BC75BB95CF2375CC6E10E6589AA54034DFE821A1DEA02680CBC;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 FC9DDF129F4505E54761F3B57013F86992078B584F9C1E9928E06463A1B99267;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 FD12542A3089DA504CBE08A5700A27210B584341E02C779CEC3EB1E810CC2053;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 FD8FAA15E7D1554C4DD69FB3F75D6307C1E69131A063A7F6C0FF93727D007C92;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D12 FE2BC24852FEE0AA458D113D4745BF33093447B6B5E18304C4A25E53F588D90D;
+    internal static readonly \u003CPrivateImplementationDetails\u003E.__StaticArrayInitTypeSize\u003D20 FE4B144DE7821557F62BBBC3A6535016E9956E595FDAA796EF3175B1D0A56A9C;
+
+    internal static uint ComputeStringHash(string s)
+    {
+        uint stringHash = 0;
+        if (s != null)
+        {
+            stringHash = 2166136261U;
+            for (int index = 0; index < s.Length; ++index)
+                stringHash = (uint) (((int) s[index] ^ (int) stringHash) * 16777619);
+        }
+        return stringHash;
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 3, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D3
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 12, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D12
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 15, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D15
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 16 /*0x10*/, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D16
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 20, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D20
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 24, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D24
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 28, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D28
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 32 /*0x20*/, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D32
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 36, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D36
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 40, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D40
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 44, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D44
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 48 /*0x30*/, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D48
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 56, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D56
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 60, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D60
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 68, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D68
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 80 /*0x50*/, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D80
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 96 /*0x60*/, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D96
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 108, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D108
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 120, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D120
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 144 /*0x90*/, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D144
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 148, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D148
+    {
+    }
+
+    [StructLayout(LayoutKind.Explicit, Size = 1024 /*0x0400*/, Pack = 1)]
+    internal struct __StaticArrayInitTypeSize\u003D1024
+    {
+    }
+}

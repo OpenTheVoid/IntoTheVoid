@@ -1,0 +1,155 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: Protos.UnloadTowerResponse
+// Assembly: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: BF1AB7EC-C9BA-4F5B-859B-95D1F3A4B3BA
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp.dll
+
+using Google.Protobuf;
+using Google.Protobuf.Collections;
+using Google.Protobuf.Reflection;
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+
+#nullable disable
+namespace Protos;
+
+public sealed class UnloadTowerResponse : 
+  IMessage<UnloadTowerResponse>,
+  IMessage,
+  IEquatable<UnloadTowerResponse>,
+  IDeepCloneable<UnloadTowerResponse>
+{
+  private static readonly MessageParser<UnloadTowerResponse> _parser = new MessageParser<UnloadTowerResponse>((Func<UnloadTowerResponse>) (() => new UnloadTowerResponse()));
+  private UnknownFieldSet _unknownFields;
+  public const int SquadIdxFieldNumber = 1;
+  private int squadIdx_;
+  public const int TowersFieldNumber = 2;
+  private static readonly MapField<int, int>.Codec _map_towers_codec = new MapField<int, int>.Codec(FieldCodec.ForInt32(8U, 0), FieldCodec.ForInt32(16U /*0x10*/, 0), 18U);
+  private readonly MapField<int, int> towers_ = new MapField<int, int>();
+
+  [DebuggerNonUserCode]
+  public static MessageParser<UnloadTowerResponse> Parser => UnloadTowerResponse._parser;
+
+  [DebuggerNonUserCode]
+  public static MessageDescriptor Descriptor => GameReflection.Descriptor.MessageTypes[43];
+
+  [DebuggerNonUserCode]
+  MessageDescriptor IMessage.Descriptor
+  {
+    get => UnloadTowerResponse.Descriptor;
+  }
+
+  [DebuggerNonUserCode]
+  public UnloadTowerResponse()
+  {
+  }
+
+  [DebuggerNonUserCode]
+  public UnloadTowerResponse(UnloadTowerResponse other)
+    : this()
+  {
+    this.squadIdx_ = other.squadIdx_;
+    this.towers_ = other.towers_.Clone();
+    this._unknownFields = UnknownFieldSet.Clone(other._unknownFields);
+  }
+
+  [DebuggerNonUserCode]
+  public UnloadTowerResponse Clone() => new UnloadTowerResponse(this);
+
+  [DebuggerNonUserCode]
+  public int SquadIdx
+  {
+    get => this.squadIdx_;
+    set => this.squadIdx_ = value;
+  }
+
+  [DebuggerNonUserCode]
+  public MapField<int, int> Towers => this.towers_;
+
+  [DebuggerNonUserCode]
+  public override bool Equals(object other) => this.Equals(other as UnloadTowerResponse);
+
+  [DebuggerNonUserCode]
+  public bool Equals(UnloadTowerResponse other)
+  {
+    if (other == null)
+      return false;
+    if (other == this)
+      return true;
+    return this.SquadIdx == other.SquadIdx && this.Towers.Equals(other.Towers) && object.Equals((object) this._unknownFields, (object) other._unknownFields);
+  }
+
+  [DebuggerNonUserCode]
+  public override int GetHashCode()
+  {
+    int num = 1;
+    if (this.SquadIdx != 0)
+      num ^= this.SquadIdx.GetHashCode();
+    int hashCode = num ^ this.Towers.GetHashCode();
+    if (this._unknownFields != null)
+      hashCode ^= this._unknownFields.GetHashCode();
+    return hashCode;
+  }
+
+  [DebuggerNonUserCode]
+  public override string ToString() => JsonFormatter.ToDiagnosticString((IMessage) this);
+
+  [DebuggerNonUserCode]
+  public void WriteTo(CodedOutputStream output)
+  {
+    if (this.SquadIdx != 0)
+    {
+      output.WriteRawTag((byte) 8);
+      output.WriteInt32(this.SquadIdx);
+    }
+    this.towers_.WriteTo(output, UnloadTowerResponse._map_towers_codec);
+    if (this._unknownFields == null)
+      return;
+    this._unknownFields.WriteTo(output);
+  }
+
+  [DebuggerNonUserCode]
+  public int CalculateSize()
+  {
+    int num = 0;
+    if (this.SquadIdx != 0)
+      num += 1 + CodedOutputStream.ComputeInt32Size(this.SquadIdx);
+    int size = num + this.towers_.CalculateSize(UnloadTowerResponse._map_towers_codec);
+    if (this._unknownFields != null)
+      size += this._unknownFields.CalculateSize();
+    return size;
+  }
+
+  [DebuggerNonUserCode]
+  public void MergeFrom(UnloadTowerResponse other)
+  {
+    if (other == null)
+      return;
+    if (other.SquadIdx != 0)
+      this.SquadIdx = other.SquadIdx;
+    this.towers_.Add((IDictionary<int, int>) other.towers_);
+    this._unknownFields = UnknownFieldSet.MergeFrom(this._unknownFields, other._unknownFields);
+  }
+
+  [DebuggerNonUserCode]
+  public void MergeFrom(CodedInputStream input)
+  {
+    uint num;
+    while ((num = input.ReadTag()) != 0U)
+    {
+      switch (num)
+      {
+        case 8:
+          this.SquadIdx = input.ReadInt32();
+          continue;
+        case 18:
+          this.towers_.AddEntriesFrom(input, UnloadTowerResponse._map_towers_codec);
+          continue;
+        default:
+          this._unknownFields = UnknownFieldSet.MergeFieldFrom(this._unknownFields, input);
+          continue;
+      }
+    }
+  }
+}

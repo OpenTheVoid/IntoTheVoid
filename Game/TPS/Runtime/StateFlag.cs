@@ -1,0 +1,65 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: TPS.RunTime.StateFlag
+// Assembly: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: BF1AB7EC-C9BA-4F5B-859B-95D1F3A4B3BA
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp.dll
+
+using System;
+
+#nullable disable
+namespace TPS.RunTime;
+
+[Flags]
+public enum StateFlag : long
+{
+  NUll = 0,
+  BInvisible = 1,
+  BlockAccuracy = 2,
+  BlockAim = 4,
+  BlockSkill = 8,
+  StopAITree = 16, // 0x0000000000000010
+  Invincible = 32, // 0x0000000000000020
+  InterruptSkills = 64, // 0x0000000000000040
+  UnArm = 128, // 0x0000000000000080
+  BlockInputMove = 256, // 0x0000000000000100
+  BlockInputCamera = 512, // 0x0000000000000200
+  BlockInputSkill = 1024, // 0x0000000000000400
+  BlockInputJump = 2048, // 0x0000000000000800
+  InMoving = 4096, // 0x0000000000001000
+  InPreparation = 8192, // 0x0000000000002000
+  BlockSeek = 16384, // 0x0000000000004000
+  InAir = 32768, // 0x0000000000008000
+  BlockSkillRePlace = 65536, // 0x0000000000010000
+  InCar = 131072, // 0x0000000000020000
+  ImmuneFalter = 262144, // 0x0000000000040000
+  BeHitState = 524288, // 0x0000000000080000
+  DontBeAdsorption = 1048576, // 0x0000000000100000
+  DontBeBeatBack = 2097152, // 0x0000000000200000
+  Ghost = 4194304, // 0x0000000000400000
+  Resurgence = 8388608, // 0x0000000000800000
+  Frozen = 16777216, // 0x0000000001000000
+  DontAutoFire = 33554432, // 0x0000000002000000
+  Glide = 67108864, // 0x0000000004000000
+  Stun = 134217728, // 0x0000000008000000
+  InfiniteBullet = 268435456, // 0x0000000010000000
+  BlockInputRotate = 536870912, // 0x0000000020000000
+  BlockInputJumpApplied = 1073741824, // 0x0000000040000000
+  FalterFall = 2147483648, // 0x0000000080000000
+  ThreatConfusion = 4294967296, // 0x0000000100000000
+  BlockShootSkill = 8589934592, // 0x0000000200000000
+  BlockFootStepAudio = 17179869184, // 0x0000000400000000
+  SynchronousMove = 34359738368, // 0x0000000800000000
+  SynchronousRot = 68719476736, // 0x0000001000000000
+  IgnoreFuelAddition = 137438953472, // 0x0000002000000000
+  Falter = 274877906944, // 0x0000004000000000
+  HideHpBar = 549755813888, // 0x0000008000000000
+  ThreatTaunted = 1099511627776, // 0x0000010000000000
+  BlockTeleport = 2199023255552, // 0x0000020000000000
+  AutoFire = 4398046511104, // 0x0000040000000000
+  ElemDot = 8796093022208, // 0x0000080000000000
+  SkillSilence = 17592186044416, // 0x0000100000000000
+  FocusState = 35184372088832, // 0x0000200000000000
+  LockWeakPoint = 70368744177664, // 0x0000400000000000
+  SkillA4Cd0 = 140737488355328, // 0x0000800000000000
+  SkillTransform = 281474976710656, // 0x0001000000000000
+}

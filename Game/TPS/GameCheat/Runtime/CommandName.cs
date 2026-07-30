@@ -1,0 +1,125 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: TPS.GameCheat.Runtime.CommandName
+// Assembly: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: BF1AB7EC-C9BA-4F5B-859B-95D1F3A4B3BA
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp.dll
+
+#nullable disable
+namespace TPS.GameCheat.Runtime;
+
+public static class CommandName
+{
+  public const string ClearAdvertiseNotPopupRecord = "取消广告不再弹窗";
+  public const string ClearActivityNotPopupRecord = "取消活动不再弹窗";
+  public const string ClearShopBuyInfoRecord = "清空商城购买记录";
+  public const string SetUserReturnBackID = "设置玩家回归 ID";
+  public const string TestPlayer017 = "测试player017";
+  public const string TestPlayer017_2 = "测试player017_2";
+  public const string ChangeCharacter = "切换角色";
+  public const string ChangeCharacterWeapon = "切换角色武器";
+  public const string CharacterReloadAim = "角色动画重载入";
+  public const string AddGold = "加钱";
+  public const string AddSkillEnergy = "加能量";
+  public const string AddTeamSkillEnergy = "加全体能量";
+  public const string AddAttr = "角色属性";
+  public const string AddMechaAttr = "机甲属性";
+  public const string CreatDrone = "创建Drone";
+  public const string CreateInteractItem = "创建新版交互物";
+  public const string CreateSummoned = "创建召唤物";
+  public const string SpawnTargetBeAiUnit = "创建木桩单位";
+  public const string TargetEnemyActionSkill = "木桩怪物释放技能";
+  public const string ViewEnemyAttributes = "显示怪物属性";
+  public const string ViewEnemyBuff = "显示怪物Buff";
+  public const string SpawnEnemy = "创建指定怪物";
+  public const string AddBuff = "添加Buff";
+  public const string RemoveBuff = "移除Buff";
+  public const string ModifySkillAttr = "修改技能属性";
+  public const string ModifySkillAttrByID = "修改技能属性(ID)";
+  public const string ReplaceCharacterSkill = "更换人物技能";
+  public const string ReplaceSkillA1Group = "更换A1技能组";
+  public const string ResetCharacterSkill = "还原人物技能";
+  public const string ResetDefaultCharacterSkill = "还原初始人物技能";
+  public const string TargetEnemyAddBuff = "木桩怪添加Buff";
+  public const string MapKill = "地图炮";
+  public const string SpawnEntity = "创建交互物";
+  public const string ReplaceCharacterFrame = "切换角色战甲";
+  public const string ShowCharacterUID = "显示角色UID";
+  public const string ViewCharacterAttributes = "显示角色属性";
+  public const string ViewCharacterBuff = "显示角色Buff";
+  public const string TimeScale = "修改时间缩放倍率";
+  public const string PauseBattle = "暂停战斗";
+  public const string EnterDialogue = "进入对话";
+  public const string LogSetting = "log设置";
+  public const string Invincible = "人物无敌";
+  public const string Resurgence = "人物锁血";
+  public const string NoSkillCoolDown = "无CD模式";
+  public const string OneShootMan = "一枪超人";
+  public const string InfiniteBullet = "无限子弹";
+  public const string InfiniteEnergy = "无限能量/耐力/燃料";
+  public const string MainVolume = "主音量";
+  public const string BGMVolume = "BGM音量";
+  public const string ModifyEquipment = "更换角色装备";
+  public const string ShowBuffToast = "buff显隐";
+  public const string DrawGizmos = "碰撞框显隐";
+  public const string DrawLine = "攻击轨道显隐";
+  public const string ShowOrHideEnemyUID = "怪物UID显隐";
+  public const string AddCharacterMod = "Mod/添加Mod";
+  public const string RmCharacterMod = "Mod/移除Mod";
+  public const string FightUIActive = "设置战斗UI激活状态";
+  public const string RogueChangeSquad = "肉鸽测试编队";
+  public const string ShowDoor = "打开房间门";
+  public const string ToFinalRoom = "进入最终房间";
+  public const string RecastGraph = "使用射线烘焙";
+  public const string UnlockTestChapter = "解锁测试章节";
+  public const string ChangeRoomState = "切换房间状态";
+  public const string AddTokenToPool = "添加Token入池";
+  public const string ClearEmyAndEndSpawner = "关闭房间怪物生成并清除场上所有怪物";
+  public const string ExitBattle = "退出战斗";
+  public const string PassBattle = "立即通关";
+  public const string EnterBattle = "进入关卡";
+  public const string SetStalkerWeight = "设置恐惧谜影权重";
+  public const string AddCurrencyGold = "加金币";
+  public const string AddItem = "添加Item";
+  public const string AddItemPool = "添加ItemPool";
+  public const string AddRandomMod = "一键添加Mod";
+  public const string AddAllMod = "一键添加所有投放Mod";
+  public const string AddCustomRivenMod = "自定义RivenMod";
+  public const string AddPlayerLv = "玩家等级加N";
+  public const string AddRoadSRank = "玩家学会等级经验加N";
+  public const string AddWeakPet = "增加虚弱宠物";
+  public const string AddPowerValue = "增加体力值";
+  public const string AddMechaSquad = "机甲编队";
+  public const string AddMrValue = "增加MR点数";
+  public const string AddWeaponOrFrameExpValue = "增加武器/战甲exp";
+  public const string AddWeaponOrFrameWithPolarity = "增加武器/战甲并设置相位";
+  public const string AddWellingPoint = "增加威灵点数";
+  public const string FullRankAllMod = "一键升满所有mod";
+  public const string GameCheatFinishStepTimer = "结束任务时间";
+  public const string GameCheatChangeTimer = "修改任务时间";
+  public const string GameCheatChangeTimeRate = "修改任务时间下降速率";
+  public const string GameCheatSetQuestTag = "设置局外任务Tag";
+  public const string CommandFinishLevelQuest = "一键完成关卡任务";
+  public const string CommandFinishStep = "完成关卡任务Step";
+  public const string CheatCheck = "作弊签到";
+  public const string PaymentFinish = "作弊充值";
+  public const string CommandAddRewardChest = "一键添加宝箱";
+  public const string CommandSetQuest = "解锁局外任务";
+  public const string CommandFullAtlas = "一键解锁全图鉴";
+  public const string CommandEnemyAtlas = "一键解锁生物图鉴";
+  public const string OpenWindow = "打开UI";
+  public const string CommandResetAccount = "重置账号状态";
+  public const string CommandSetGuide = "测试按键隐藏";
+  public const string CommandExamUI = "显示考试作弊关卡";
+  public const string CommandSetFrame = "设置帧数";
+  public const string CommandHitFly = "击飞";
+  public const string CommandAutoGuide = "强制关闭自动系统流程";
+  public const string IllegalWordReplace = "屏蔽词替换*";
+  public const string CommandZZRTestGyro = "调整gyro系数";
+  public const string TestItemPool = "测试局内ItemPool";
+  public const string SmartAimAssist = "开关智能瞄准";
+  public const string SetAimAssistRotateSpd = "设置准星吸附速度";
+  public const string UnlockGuildResearch = "解锁所有社团研究项目";
+  public const string SetMileScore = "设置里程碑值";
+  public const string ChangeUserCamp = "修改自己选的阵容";
+  public const string CompleteBounty = "完成指定悬赏";
+}

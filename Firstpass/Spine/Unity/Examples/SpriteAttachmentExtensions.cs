@@ -1,0 +1,73 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: Spine.Unity.Examples.SpriteAttachmentExtensions
+// Assembly: Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: CB63CE68-BE6B-4FA2-B734-3D1FD32F0277
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp-firstpass.dll
+
+using Spine.Unity.Modules.AttachmentTools;
+using System;
+using UnityEngine;
+
+#nullable disable
+namespace Spine.Unity.Examples;
+
+public static class SpriteAttachmentExtensions
+{
+  [Obsolete]
+  public static RegionAttachment AttachUnitySprite(
+    this Skeleton skeleton,
+    string slotName,
+    Sprite sprite,
+    string shaderName = "Spine/Skeleton",
+    bool applyPMA = true,
+    float rotation = 0.0f)
+  {
+    return skeleton.AttachUnitySprite(slotName, sprite, Shader.Find(shaderName), applyPMA, rotation);
+  }
+
+  [Obsolete]
+  public static RegionAttachment AddUnitySprite(
+    this SkeletonData skeletonData,
+    string slotName,
+    Sprite sprite,
+    string skinName = "",
+    string shaderName = "Spine/Skeleton",
+    bool applyPMA = true,
+    float rotation = 0.0f)
+  {
+    return skeletonData.AddUnitySprite(slotName, sprite, skinName, Shader.Find(shaderName), applyPMA, rotation);
+  }
+
+  [Obsolete]
+  public static RegionAttachment AttachUnitySprite(
+    this Skeleton skeleton,
+    string slotName,
+    Sprite sprite,
+    Shader shader,
+    bool applyPMA,
+    float rotation = 0.0f)
+  {
+    RegionAttachment regionAttachment = applyPMA ? sprite.ToRegionAttachmentPMAClone(shader, rotation: rotation) : sprite.ToRegionAttachment(new Material(shader), rotation);
+    skeleton.FindSlot(slotName).Attachment = (Attachment) regionAttachment;
+    return regionAttachment;
+  }
+
+  [Obsolete]
+  public static RegionAttachment AddUnitySprite(
+    this SkeletonData skeletonData,
+    string slotName,
+    Sprite sprite,
+    string skinName,
+    Shader shader,
+    bool applyPMA,
+    float rotation = 0.0f)
+  {
+    RegionAttachment regionAttachment = applyPMA ? sprite.ToRegionAttachmentPMAClone(shader, rotation: rotation) : sprite.ToRegionAttachment(new Material(shader), rotation);
+    int slotIndex = skeletonData.FindSlotIndex(slotName);
+    Skin skin = skeletonData.DefaultSkin;
+    if (skinName != "")
+      skin = skeletonData.FindSkin(skinName);
+    skin.AddAttachment(slotIndex, regionAttachment.Name, (Attachment) regionAttachment);
+    return regionAttachment;
+  }
+}

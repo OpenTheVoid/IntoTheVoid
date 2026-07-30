@@ -1,0 +1,60 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: UnityGameFramework.Runtime.SoundAgentHelperBase
+// Assembly: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: BF1AB7EC-C9BA-4F5B-859B-95D1F3A4B3BA
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp.dll
+
+using GameFramework.Sound;
+using System;
+using UnityEngine;
+using UnityEngine.Audio;
+
+#nullable disable
+namespace UnityGameFramework.Runtime;
+
+public abstract class SoundAgentHelperBase : MonoBehaviour, ISoundAgentHelper
+{
+  public abstract bool IsPlaying { get; }
+
+  public abstract float Length { get; }
+
+  public abstract float Time { get; set; }
+
+  public abstract bool Mute { get; set; }
+
+  public abstract bool Loop { get; set; }
+
+  public abstract int Priority { get; set; }
+
+  public abstract float Volume { get; set; }
+
+  public abstract float Pitch { get; set; }
+
+  public abstract float PanStereo { get; set; }
+
+  public abstract float SpatialBlend { get; set; }
+
+  public abstract float MaxDistance { get; set; }
+
+  public abstract float DopplerLevel { get; set; }
+
+  public abstract AudioMixerGroup AudioMixerGroup { get; set; }
+
+  public abstract event EventHandler<ResetSoundAgentEventArgs> ResetSoundAgent;
+
+  public abstract void Play(float fadeInSeconds);
+
+  public abstract void Stop(float fadeOutSeconds);
+
+  public abstract void Pause(float fadeOutSeconds);
+
+  public abstract void Resume(float fadeInSeconds);
+
+  public abstract void Reset();
+
+  public abstract bool SetSoundAsset(object soundAsset);
+
+  public abstract void SetBindingEntity(Entity bindingEntity);
+
+  public abstract void SetWorldPosition(Vector3 worldPosition);
+}

@@ -1,0 +1,76 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: Org.BouncyCastle.Asn1.DerBoolean
+// Assembly: Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: CB63CE68-BE6B-4FA2-B734-3D1FD32F0277
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp-firstpass.dll
+
+using Org.BouncyCastle.Utilities;
+using System;
+
+#nullable disable
+namespace Org.BouncyCastle.Asn1;
+
+public class DerBoolean : Asn1Object
+{
+  private readonly byte value;
+  public static readonly DerBoolean False = new DerBoolean(false);
+  public static readonly DerBoolean True = new DerBoolean(true);
+
+  public static DerBoolean GetInstance(object obj)
+  {
+    switch (obj)
+    {
+      case null:
+      case DerBoolean _:
+        return (DerBoolean) obj;
+      default:
+        throw new ArgumentException("illegal object in GetInstance: " + Platform.GetTypeName(obj));
+    }
+  }
+
+  public static DerBoolean GetInstance(bool value) => !value ? DerBoolean.False : DerBoolean.True;
+
+  public static DerBoolean GetInstance(Asn1TaggedObject obj, bool isExplicit)
+  {
+    Asn1Object asn1Object = obj.GetObject();
+    return isExplicit || asn1Object is DerBoolean ? DerBoolean.GetInstance((object) asn1Object) : DerBoolean.FromOctetString(((Asn1OctetString) asn1Object).GetOctets());
+  }
+
+  public DerBoolean(byte[] val)
+  {
+    this.value = val.Length == 1 ? val[0] : throw new ArgumentException("byte value should have 1 byte in it", nameof (val));
+  }
+
+  private DerBoolean(bool value) => this.value = value ? byte.MaxValue : (byte) 0;
+
+  public bool IsTrue => this.value > (byte) 0;
+
+  internal override void Encode(DerOutputStream derOut)
+  {
+    derOut.WriteEncoded(1, new byte[1]{ this.value });
+  }
+
+  protected override bool Asn1Equals(Asn1Object asn1Object)
+  {
+    return asn1Object is DerBoolean derBoolean && this.IsTrue == derBoolean.IsTrue;
+  }
+
+  protected override int Asn1GetHashCode() => this.IsTrue.GetHashCode();
+
+  public override string ToString() => !this.IsTrue ? "FALSE" : "TRUE";
+
+  internal static DerBoolean FromOctetString(byte[] value)
+  {
+    if (value.Length != 1)
+      throw new ArgumentException("BOOLEAN value should have 1 byte in it", nameof (value));
+    switch (value[0])
+    {
+      case 0:
+        return DerBoolean.False;
+      case byte.MaxValue:
+        return DerBoolean.True;
+      default:
+        return new DerBoolean(value);
+    }
+  }
+}

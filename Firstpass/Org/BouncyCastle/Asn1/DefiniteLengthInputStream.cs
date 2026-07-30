@@ -1,0 +1,77 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: Org.BouncyCastle.Asn1.DefiniteLengthInputStream
+// Assembly: Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: CB63CE68-BE6B-4FA2-B734-3D1FD32F0277
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp-firstpass.dll
+
+using Org.BouncyCastle.Utilities.IO;
+using System;
+using System.IO;
+
+#nullable disable
+namespace Org.BouncyCastle.Asn1;
+
+internal class DefiniteLengthInputStream : LimitedInputStream
+{
+  private static readonly byte[] EmptyBytes = new byte[0];
+  private readonly int _originalLength;
+  private int _remaining;
+
+  internal DefiniteLengthInputStream(Stream inStream, int length)
+    : base(inStream, length)
+  {
+    this._originalLength = length >= 0 ? length : throw new ArgumentException("negative lengths not allowed", nameof (length));
+    this._remaining = length;
+    if (length != 0)
+      return;
+    this.SetParentEofDetect(true);
+  }
+
+  internal int Remaining => this._remaining;
+
+  public override int ReadByte()
+  {
+    if (this._remaining == 0)
+      return -1;
+    int num = this._in.ReadByte();
+    if (num < 0)
+      throw new EndOfStreamException($"DEF length {this._originalLength.ToString()} object truncated by {this._remaining.ToString()}");
+    if (--this._remaining != 0)
+      return num;
+    this.SetParentEofDetect(true);
+    return num;
+  }
+
+  public override int Read(byte[] buf, int off, int len)
+  {
+    if (this._remaining == 0)
+      return 0;
+    int count = System.Math.Min(len, this._remaining);
+    int num = this._in.Read(buf, off, count);
+    if (num < 1)
+      throw new EndOfStreamException($"DEF length {this._originalLength.ToString()} object truncated by {this._remaining.ToString()}");
+    if ((this._remaining -= num) == 0)
+      this.SetParentEofDetect(true);
+    return num;
+  }
+
+  internal void ReadAllIntoByteArray(byte[] buf)
+  {
+    if (this._remaining != buf.Length)
+      throw new ArgumentException("buffer length not right for data");
+    if ((this._remaining -= Streams.ReadFully(this._in, buf)) != 0)
+      throw new EndOfStreamException($"DEF length {this._originalLength.ToString()} object truncated by {this._remaining.ToString()}");
+    this.SetParentEofDetect(true);
+  }
+
+  internal byte[] ToArray()
+  {
+    if (this._remaining == 0)
+      return DefiniteLengthInputStream.EmptyBytes;
+    byte[] buf = new byte[this._remaining];
+    if ((this._remaining -= Streams.ReadFully(this._in, buf)) != 0)
+      throw new EndOfStreamException($"DEF length {this._originalLength.ToString()} object truncated by {this._remaining.ToString()}");
+    this.SetParentEofDetect(true);
+    return buf;
+  }
+}

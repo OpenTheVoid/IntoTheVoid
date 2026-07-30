@@ -1,0 +1,24 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: Effector
+// Assembly: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: BF1AB7EC-C9BA-4F5B-859B-95D1F3A4B3BA
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp.dll
+
+using UnityEngine;
+
+#nullable disable
+public class Effector : MonoBehaviour
+{
+  [Range(0.0f, 1f)]
+  public float positionWeight;
+  [Range(0.0f, 1f)]
+  public float rotationWeight;
+  [Range(0.0f, 1f)]
+  public float pullWeight;
+
+  private void Update()
+  {
+    float weight = (float) (((double) this.positionWeight + (double) this.rotationWeight + (double) this.pullWeight) / 3.0);
+    this.GetComponent<Renderer>().material.color = SampleUtility.FadeEffectorColorByWeight(Color.magenta, weight);
+  }
+}

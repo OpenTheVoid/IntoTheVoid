@@ -1,0 +1,44 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: TPS.RunTime.ReplaceFrame
+// Assembly: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: BF1AB7EC-C9BA-4F5B-859B-95D1F3A4B3BA
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp.dll
+
+using TPSData;
+using TPSFramework;
+using UnityEngine;
+
+#nullable disable
+namespace TPS.RunTime;
+
+public class ReplaceFrame : NormalChangeCharacter
+{
+  private Transform modelSlot;
+
+  public override void ShowPrefab(int charaID, SkillIndex skillIndex, CharacterUnit charaUnit)
+  {
+    if (ExcelUtility.GetShtByItemLinkID<FrameSuitSht>(charaUnit.frameSht.DefaultSuit) == null)
+      return;
+    switch (charaUnit)
+    {
+      case SelfUnit beUnit1:
+        EntityExtension.ShowCharacter(charaID, beUnit1);
+        break;
+      case PlayerUnit beUnit2:
+        EntityExtension.ShowBattlePlayer(charaID, beUnit2);
+        break;
+    }
+  }
+
+  public override void ShowPrefabAfter(CharacterUnit nextCharacter)
+  {
+    nextCharacter.ChangeFrameCallBack();
+  }
+
+  public override void OnChangeCharacterAbility(CharacterUnit characterUnit)
+  {
+    characterUnit.RefreshFrameSkill();
+    base.OnChangeCharacterAbility(characterUnit);
+    characterUnit.RefreshFrameSkillAfter();
+  }
+}

@@ -1,0 +1,83 @@
+﻿// Decompiled with JetBrains decompiler
+// Type: TPSData.SystemAttributeType
+// Assembly: Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+// MVID: BF1AB7EC-C9BA-4F5B-859B-95D1F3A4B3BA
+// Assembly location: D:\Documents\project\Reverse\IntoTheVoid\assets\TextAsset\Assembly-CSharp.dll
+
+using XLua;
+
+#nullable disable
+namespace TPSData;
+
+[LuaCallCSharp(GenFlag.No)]
+public enum SystemAttributeType
+{
+  Null,
+  ChargeWeaponElementFlagDmg,
+  ChargeWPElement0Dmg,
+  ChargeWPElement1Dmg,
+  ChargeWPElement2Dmg,
+  ChargeWPElement3Dmg,
+  ChargeWPElement4Dmg,
+  ChargeWPElement5Dmg,
+  ChargeWPElement6Dmg,
+  ChargeWPElement7Dmg,
+  ChargeWPElement8Dmg,
+  ChargeWPElement9Dmg,
+  ChargeWPElement10Dmg,
+  ChargeAtkSpd,
+  ChargeMaxAmmo,
+  ChargeAccuracy,
+  ChargeShrapnel,
+  ChargeReloadTime,
+  ChargePierceRate,
+  ChargeOptimalRange,
+  ChargeCrit,
+  ChargeCritMult,
+  ChargeExtraAttachFix,
+  ChargeTriggerRate,
+  ChargeDmgRange,
+  ChargeMaxAttenuationRange,
+  ChargeCrosshairRangeShow,
+  ChargePierce,
+  ChargeDotDuration,
+  ChargeAARange,
+  ChargeFireMode,
+  ChargeTendencyFix,
+  ChargeCrosshairRange,
+  ChargeAttackRigidity,
+  RangeWeaponElementFlagDmg,
+  RangeWPElement0Dmg,
+  RangeWPElement1Dmg,
+  RangeWPElement2Dmg,
+  RangeWPElement3Dmg,
+  RangeWPElement4Dmg,
+  RangeWPElement5Dmg,
+  RangeWPElement6Dmg,
+  RangeWPElement7Dmg,
+  RangeWPElement8Dmg,
+  RangeWPElement9Dmg,
+  RangeWPElement10Dmg,
+  RangeAtkSpd,
+  RangeMaxAmmo,
+  RangeAccuracy,
+  RangeShrapnel,
+  RangeReloadTime,
+  RangePierceRate,
+  RangeOptimalRange,
+  RangeCrit,
+  RangeCritMult,
+  RangeExtraAttachFix,
+  RangeTriggerRate,
+  RangeDmgRange,
+  RangeMaxAttenuationRange,
+  RangeCrosshairRangeShow,
+  RangePierce,
+  RangeDotDuration,
+  RangeAARange,
+  RangeFireMode,
+  RangeTendencyFix,
+  RangeCrosshairRange,
+  RangeAttackRigidity,
+  MaxCount,
+}
