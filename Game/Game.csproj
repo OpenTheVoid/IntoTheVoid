@@ -39,7 +39,7 @@
     <ItemGroup>
         <ProjectReference Include="../Firstpass/Firstpass.csproj"/>
 
-        <Reference Include="mscorlib" HintPath = "../_AotAssemblies/DOTween.dll"/>
+        <Reference Include="mscorlib" HintPath = "../_AotAssemblies/mscorlib.dll"/>
         <Reference Include="Ak.Wwise.Api.WAAPI"/>
         <Reference Include="AK.Wwise.Unity.API"/>
         <Reference Include="AK.Wwise.Unity.API.WwiseTypes"/>

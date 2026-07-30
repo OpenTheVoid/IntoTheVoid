@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <!--Project was exported from assembly: D:\Documents\project\Reverse\IntoTheVoid\Solution\_AotAssemblies\GameStart.dll-->
+    <PropertyGroup>
+        <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+        <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+        <ProjectGuid>{E7E2E87C-0F6B-4CF5-AF39-8091E2A1210A}</ProjectGuid>
+        <OutputType>Library</OutputType>
+        <AssemblyName>GameStart</AssemblyName>
+        <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+        <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+        <TargetFrameworkProfile/>
+        <LangVersion>14.0</LangVersion>
+        <Nullable>enable</Nullable>
+        <ApplicationVersion>0.0.0.0</ApplicationVersion>
+        <FileAlignment>512</FileAlignment>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <DebugSymbols>true</DebugSymbols>
+        <DebugType>full</DebugType>
+        <Optimize>false</Optimize>
+        <OutputPath>bin\Debug\</OutputPath>
+        <DefineConstants>DEBUG;TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <DebugType>pdbonly</DebugType>
+        <Optimize>true</Optimize>
+        <OutputPath>bin\Release\</OutputPath>
+        <DefineConstants>TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+    </PropertyGroup>
+    <ItemGroup>
+        <Reference Include="mscorlib" HintPath="../_AotAssemblies/mscorlib.dll"/>
+        <Reference Include="AOTScripts" HintPath="lib\AOTScripts.dll"/>
+        <Reference Include="HybridCLR.Runtime" HintPath="lib\HybridCLR.Runtime.dll">
+        </Reference>
+        <Reference Include="LitJson">
+            <HintPath>lib\LitJson.dll</HintPath>
+        </Reference>
+        <Reference Include="Newtonsoft.Json">
+            <HintPath>lib\Newtonsoft.Json.dll</HintPath>
+        </Reference>
+        <Reference Include="Sirenix.OdinInspector.Attributes">
+            <!--      <HintPath>lib\Sirenix.OdinInspector.Attributes.dll</HintPath>-->
+            <HintPath>../_stub/Sirenix.OdinInspector.Attributes.dll</HintPath>
+        </Reference>
+        <Reference Include="System"/>
+        <Reference Include="System.Core"/>
+        <Reference Include="UniRx.Async">
+            <HintPath>lib\UniRx.Async.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AnimationModule">
+            <HintPath>lib\UnityEngine.AnimationModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.AssetBundleModule">
+            <HintPath>lib\UnityEngine.AssetBundleModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.CoreModule">
+            <HintPath>lib\UnityEngine.CoreModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UI">
+            <HintPath>lib\UnityEngine.UI.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UIModule">
+            <HintPath>lib\UnityEngine.UIModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityWebRequestModule">
+            <HintPath>lib\UnityEngine.UnityWebRequestModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.UnityWebRequestModule">
+            <HintPath>../_AotAssemblies/UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+        </Reference>
+        <Reference Include="UnityEngine.VideoModule">
+            <HintPath>lib\UnityEngine.VideoModule.dll</HintPath>
+        </Reference>
+        <Reference Include="YooAsset">
+            <HintPath>lib\YooAsset.dll</HintPath>
+        </Reference>
+
+        <Compile Include="APPCofing.cs"/>
+        <Compile Include="GameAPP.cs"/>
+        <Compile Include="PatchLogic.cs"/>
+        <Compile Include="PatchView.cs"/>
+        <Compile Include="LuaFunction.cs"/>
+        <Compile Include="MonoPInvokeWrapperPreserves.cs"/>
+        <Compile Include="BuildinFileManifest.cs"/>
+        <Compile Include="StreamingAssetsDefine.cs"/>
+        <Compile Include="RemoteServices.cs"/>
+        <Compile Include="FileStreamDecryption.cs"/>
+        <Compile Include="BundleStream.cs"/>
+        <Compile Include="GameQueryServices.cs"/>
+        <Compile Include="StreamingAssetsHelper.cs"/>
+        <Compile Include="XLuaBase\lua_CSFunction.cs"/>
+        <Compile Include="XLuaBase\Lua.cs"/>
+        <Compile Include="HoTView\UpdateDialogBtnData.cs"/>
+        <Compile Include="HoTView\UpdateDialogWindowData.cs"/>
+        <Compile Include="AssemblyInfo.cs"/>
+    </ItemGroup>
+    <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
