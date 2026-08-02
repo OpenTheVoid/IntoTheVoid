@@ -37,6 +37,7 @@
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     </PropertyGroup>
     <ItemGroup>
+        <ProjectReference Include="../GameStart/GameStart.csproj"/>
         <ProjectReference Include="../Firstpass/Firstpass.csproj"/>
 
         <Reference Include="mscorlib" HintPath = "../_AotAssemblies/mscorlib.dll"/>
@@ -61,7 +62,7 @@
         <Reference Include="DOTweenPro"/>
         <Reference Include="Drawing"/>
         <Reference Include="GameFramework"/>
-        <Reference Include="GameStart"/>
+<!--        <Reference Include="GameStart"/>-->
         <Reference Include="Google.Protobuf"/>
         <Reference Include="HybridCLR.Runtime"/>
         <Reference Include="ICSharpCode.SharpZipLib"/>
