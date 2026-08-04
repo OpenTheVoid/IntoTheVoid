@@ -711,20 +711,21 @@ public class PatchLogic
     if (APPCofing.instance.openHot && !APPCofing.instance.closeHotlDll)
     {
       int filesPerFrame = 10;
-      int num2 = 0;
+      int handledFileCount = 0;
       HomologousImageMode mode = HomologousImageMode.SuperSet;
       ResourcePackage package = YooAssets.GetPackage("intothevoid");
       AssetInfo[] infos = package.GetAssetInfos("AOTAssemblies");
       Debug.Log((object) ("AOTAssemblies:" + infos.Length.ToString()));
-      for (int i = 0; i < infos.Length; ++i)
+
+      foreach (AssetInfo asset in infos)
       {
-        AssetHandle assetHandle = package.LoadAssetSync<TextAsset>(infos[i].AssetPath);
-        if (assetHandle.IsDone && assetHandle.AssetObject != (UnityEngine.Object) null)
+        AssetHandle assetHandle = package.LoadAssetSync<TextAsset>(asset.AssetPath);
+        if (assetHandle.IsDone && assetHandle.AssetObject != null)
         {
           TextAsset assetObject = assetHandle.AssetObject as TextAsset;
           try
           {
-            int num3 = (int) RuntimeApi.LoadMetadataForAOTAssembly(assetObject.bytes, mode);
+            RuntimeApi.LoadMetadataForAOTAssembly(assetObject!.bytes, mode);
           }
           catch (Exception ex)
           {
@@ -732,14 +733,16 @@ public class PatchLogic
           }
           assetHandle.Release();
         }
-        ++num2;
-        if (num2 >= filesPerFrame)
+
+        ++handledFileCount;
+        if (handledFileCount >= filesPerFrame)
         {
           uniTask = UniTask.DelayFrame(1);
           int num4 = await uniTask;
-          num2 = 0;
+          handledFileCount = 0;
         }
       }
+
       this.patchView.SetProgress(0.9f, this.patchView.GetTipsText("CsTip_PreLoadDll"), true);
       uniTask = UniTask.DelayFrame(1);
       int num5 = await uniTask;
@@ -748,23 +751,22 @@ public class PatchLogic
         this.DownlocalDll();
         return;
       }
-      for (int index = 0; index < this.hotDlls.Count; ++index)
+      foreach (string hotDll in this.hotDlls)
       {
-        AssetHandle assetHandle = package.LoadAssetSync<TextAsset>(this.hotDlls[index]);
-        if (assetHandle.IsDone && assetHandle.AssetObject != (UnityEngine.Object) null)
+        AssetHandle assetHandle = package.LoadAssetSync<TextAsset>(hotDll);
+        if (!assetHandle.IsDone || assetHandle.AssetObject == (UnityEngine.Object)null) continue;
+
+        TextAsset assetObject = assetHandle.AssetObject as TextAsset;
+        try
         {
-          TextAsset assetObject = assetHandle.AssetObject as TextAsset;
-          try
-          {
-            Assembly.Load(assetObject.bytes);
-            Debug.Log((object) ("LoadHotUpdateAssemblies:" + this.hotDlls[index]));
-          }
-          catch (Exception ex)
-          {
-            Debug.LogError((object) ex.Message);
-          }
-          assetHandle.Release();
+          Assembly.Load(assetObject!.bytes);
+          Debug.Log("LoadHotUpdateAssemblies:" + hotDll);
         }
+        catch (Exception ex)
+        {
+          Debug.LogError(ex.Message);
+        }
+        assetHandle.Release();
       }
       package = (ResourcePackage) null;
       infos = (AssetInfo[]) null;
